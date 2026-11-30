@@ -22,6 +22,14 @@ The project demonstrates:
 - PostgreSQL data persistence across application deployments
 
 
+## BankOps — End-to-End Project Workflow
+
+![BankOps Project Workflow](Bankops-Workflow.png)
+
+[Download PowerPoint Workflow](BankOps%20Project%20Workflow.pptx)
+
+The GitOps image-tag update is a manual promotion step; Argo CD reconciles the declared configuration. The separate push-based Helm deployment is described below.
+
 ## CI/CD Architecture
 
 BankOps uses two GitHub Actions workflows.
